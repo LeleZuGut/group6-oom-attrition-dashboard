@@ -1,0 +1,10 @@
+# Python packages for the dashboard (Python 3.12 or 3.13; shap 0.54.1 needs Python 3.12 or newer)
+# Install with:  pip install -r requirements.txt
+# scikit-learn and shap are pinned to the versions used in the notebooks, so all numbers match.
+pandas>=2.2
+numpy>=2.0
+scikit-learn==1.9.1
+shap==0.54.1
+matplotlib>=3.8
+plotly>=5.24
+streamlit>=1.50
